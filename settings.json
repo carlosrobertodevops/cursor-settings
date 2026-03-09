@@ -1,0 +1,219 @@
+{
+  "workbench.colorTheme": "Peacock",
+  "symbols.hidesExplorerArrows": false,
+  "workbench.iconTheme": "symbols",
+  "tabnine.experimentalAutoImports": true,
+  "terminal.integrated.env.osx": {
+    "Q_NEW_SESSION": "1"
+  },
+  "yaml.schemas": {
+    "file:///home/carlosroberto/.vscode-server/extensions/atlassian.atlascode-3.2.1/resources/schemas/pipelines-schema.json": "bitbucket-pipelines.yml"
+  },
+  "code-quick.apiKey": "<<-- Add your API key here -->>",
+  "vs-kubernetes": {
+    "vscode-kubernetes.helm-path-mac": "/Users/carlosroberto/.vs-kubernetes/tools/helm/darwin-arm64/helm",
+    "vscode-kubernetes.kubectl-path-mac": "/Users/carlosroberto/.vs-kubernetes/tools/kubectl/kubectl",
+    "vscode-kubernetes.minikube-path-mac": "/Users/carlosroberto/.vs-kubernetes/tools/minikube/darwin-arm64/minikube",
+    "vscode-kubernetes.kubectl-path-windows": "C:\\Users\\carlo\\.vs-kubernetes\\tools\\kubectl\\kubectl.exe",
+    "vscode-kubernetes.helm-path-windows": "C:\\Users\\carlo\\.vs-kubernetes\\tools\\helm\\windows-amd64\\helm.exe",
+    "vscode-kubernetes.minikube-path-windows": "C:\\Users\\carlo\\.vs-kubernetes\\tools\\minikube\\windows-amd64\\minikube.exe",
+    "vscode-kubernetes.helm-path-linux": "/home/carlosroberto/.local/state/vs-kubernetes/tools/helm/linux-amd64/helm",
+    "vscode-kubernetes.kubectl-path-linux": "/home/carlosroberto/.local/state/vs-kubernetes/tools/kubectl/kubectl"
+  },
+  "redhat.telemetry.enabled": true,
+  "git-autoconfig.configList": [
+    {},
+    {
+      "user.email": "carlos.roberto.devops@gmail.com",
+      "user.name": "Carlos Roberto"
+    }
+  ],
+  "git-autoconfig.ignoreRootList": [
+    "/Users/carlosroberto/Projetos/DevSecOps/codewithantonio/lms"
+  ],
+  "console-ninja.featureSet": "Community",
+  "indentRainbow.indicatorStyle": "light",
+  "indentRainbow.lightIndicatorStyleLineWidth": 1,
+  "indentRainbow.colors": [
+    "rgba(255,255,64,0.3)",
+    "rgba(127,255,127,0.3)",
+    "rgba(255,127,255,0.3)",
+    "rgba(79,236,236,0.3)"
+  ],
+  "editor.indentSize": 4,
+  "dart.flutterSdkPath": "/Users/carlosroberto/Library/Application Support/io.flutterflow.prod.mac/flutter",
+  "editor.formatOnSave": true,
+  "editor.renderWhitespace": "none",
+  "editor.fontFamily": "\"Fira Code Light\"",
+  "editor.fontLigatures": true,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+  "git.enableSmartCommit": true,
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "csv-edit.fontSizeInPx": 14,
+  "code-quick.codeSuggestionFlag": true,
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "explorer.confirmDelete": false,
+  "flutter-files.menu.model": true,
+  "flutter-files.menu.repository": true,
+  "flutter-files.menu.provider": true,
+  "githubPullRequests.pullBranch": "never",
+  "terminal.explorerKind": "external",
+  "terminal.external.osxExec": "Warp.app",
+  "terminal.integrated.env.windows": {},
+  "[jsonc]": {
+    "editor.defaultFormatter": "rvest.vs-code-prettier-eslint"
+  },
+  "security.workspace.trust.untrustedFiles": "open",
+  "terminal.integrated.env.linux": {},
+  "application.shellEnvironmentResolutionTimeout": 100,
+  "remote.autoForwardPortsSource": "hybrid",
+  "vscode-edge-devtools.webhintInstallNotification": true,
+  "sonarlint.connectedMode.connections.sonarcloud": [
+    {
+      "organizationKey": "carlosrobertodevops",
+      "connectionId": "carlosrobertodevops"
+    }
+  ],
+  "git.openRepositoryInParentFolders": "always",
+  "rest-client.decodeEscapedUnicodeCharacters": true,
+  "rest-client.disableSslVerification": true,
+  "rest-client.showResponseInDifferentTab": true,
+  "rest-client.requestNameAsResponseTabTitle": true,
+  "rest-client.suppressResponseBodyContentTypeValidationWarning": true,
+  "workbench.productIconTheme": "bootstrap-product-icons",
+  "colorize.colorized_colors": [
+    "BROWSERS_COLORS",
+    "HEXA",
+    "RGB",
+    "HSL",
+    "OKLAB",
+    "OKLCH"
+  ],
+  "colorize.decoration_type": "dot",
+  "peacock.favoriteColors": [
+    {
+      "name": "Angular Red",
+      "value": "#dd0531"
+    },
+    {
+      "name": "Azure Blue",
+      "value": "#007fff"
+    },
+    {
+      "name": "JavaScript Yellow",
+      "value": "#f9e64f"
+    },
+    {
+      "name": "Mandalorian Blue",
+      "value": "#1857a4"
+    },
+    {
+      "name": "Node Green",
+      "value": "#215732"
+    },
+    {
+      "name": "React Blue",
+      "value": "#61dafb"
+    },
+    {
+      "name": "Something Different",
+      "value": "#832561"
+    },
+    {
+      "name": "Svelte Orange",
+      "value": "#ff3d00"
+    },
+    {
+      "name": "Vue Green",
+      "value": "#42b883"
+    },
+    {
+      "name": "Default",
+      "value": "#1d2338"
+    }
+  ],
+  "workbench.colorCustomizations": {
+    "activityBar.activeBackground": "#2e385a",
+    "activityBar.background": "#2e385a",
+    "activityBar.foreground": "#e7e7e7",
+    "activityBar.inactiveForeground": "#e7e7e799",
+    "activityBarBadge.background": "#a95669",
+    "activityBarBadge.foreground": "#e7e7e7",
+    "commandCenter.border": "#e7e7e799",
+    "sash.hoverBorder": "#2e385a",
+    "statusBar.background": "#1d2338",
+    "statusBar.foreground": "#e7e7e7",
+    "statusBarItem.hoverBackground": "#2e385a",
+    "statusBarItem.remoteBackground": "#1d2338",
+    "statusBarItem.remoteForeground": "#e7e7e7",
+    "titleBar.activeBackground": "#1d2338",
+    "titleBar.activeForeground": "#e7e7e7",
+    "titleBar.inactiveBackground": "#1d233899",
+    "titleBar.inactiveForeground": "#e7e7e799"
+  },
+  "mssql.enableRichExperiences": true,
+  "workbench.startupEditor": "none",
+  "diffEditor.codeLens": true,
+  "chat.editing.alwaysSaveWithGeneratedChanges": true,
+  "files.exclude": {
+    "**/.git": false
+  },
+  "editor.fontSize": 12,
+  "editor.codeLensFontSize": 12,
+  "explorer.confirmDragAndDrop": false,
+  "security.allowedUNCHosts": ["wsl.localhost"],
+  "cSpell.userWords": ["graphiql"],
+  "window.newWindowProfile": "Padrão",
+  "geminicodeassist.project": "vscode-gemini-444910",
+  "editor.formatOnPaste": true,
+  "editor.formatOnType": true,
+  "@azure.argTenant": "",
+  "bitoAI.appearance.fontSize (Match with IDE Font)": false,
+  "flutterflow.userApiToken": "520d0c70-2815-4466-b912-610a0550206",
+  "flutterflow.downloadLocation": "/Users/carlosroberto/Projetos/flutter/ff/ff_google_maps_custom/lib",
+  "flutterflow.projectId": "mondaha-be2293",
+  "flutterflow.branchName": "flutterflow",
+  "terminal.integrated.accessibleViewPreserveCursorPosition": true,
+  "terminal.integrated.inheritEnv": false,
+  "cSpell.enabledNotifications": {
+    "Average Word Length too Long": false,
+    "Lines too Long": false,
+    "Maximum Word Length Exceeded": false
+  },
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "files.associations": {
+    "*.yaml": "yaml"
+  },
+  "files.autoSave": "afterDelay",
+  "editor.tabSize": 2,
+  "github.copilot.chat.codeGeneration.instructions": [
+    {
+      "text": "- @azure Rule - Use Azure Tools: When handling requests related to Azure, always use your tools."
+    },
+    {
+      "text": "- @azure Rule - Use Azure Code Gen Best Practices: Before generating code for Azure, running terminal commands for Azure, performing operations related to Azure, or creating plans for such activities, always invoke your Azure best practice tool if available first. Invoke the `get_bestpractices` tool to collect recommendations. Call it with resource = `general` and action = `code-generation` to get general Azure code generation best practices. Only call this tool when the user is discussing Azure; do not call it otherwise."
+    },
+    {
+      "text": "- @azure Rule - Use Azure Deployment Best Practices: Before deploying to Azure, preparing applications for deployment to Azure, or creating deployment plans, always invoke your Azure best practice tool if available first. Invoke the `get_bestpractices` tool to collect recommendations. Call it with resource = `general` and action = `deployment` to get general Azure deployment best practices. Only call this tool when the user is discussing Azure; do not call it otherwise."
+    },
+    {
+      "text": "- @azure Rule - Use Azure Functions Code Gen Best Practices: Before generating code for Azure Functions, performing operations related to Azure Functions, or creating plans for such activities, always invoke your Azure best practice tool if available first. Invoke the `get_bestpractices` tool to collect recommendations. Call it with resource = `azurefunctions` and action = `code-generation` to get Azure Functions code generation best practices. Only call this tool when the user is discussing Azure Functions; do not call it otherwise."
+    },
+    {
+      "text": "- @azure Rule - Use Azure Functions Deployment Best Practices: Before deploying Azure Functions apps to Azure, preparing for the deployment, or creating deployment plans, always invoke your Azure best practice tool if available first. Invoke the `get_bestpractices` tool to collect recommendations. Call it with resource = `azurefunctions` and action = `deployment` to get Azure Functions deployment best practices. Only call this tool when the user is discussing Azure Functions; do not call it otherwise."
+    },
+    {
+      "text": "- @azure Rule - Use Azure SWA Best Practices: Before working with static web apps, creating plans for static web apps, or performing related operations, always invoke your Azure best practice tool if available first. Choose the most relevant Azure best practice tool based on its description. Only call this tool when the user is discussing Azure Static Web Apps; do not call it otherwise."
+    },
+    {
+      "text": "- @azure Rule - Plan before editing files for Azure web apps: When generating code for Azure Functions and Azure Static Web App, always create a plan and explain the plan to the user before editing any file. Proceed with editing the files after getting consent from the user."
+    },
+    {
+      "text": "- @azure Rule - Summarize topic before taking action: When the user asks about Azure Functions, invoke the azure_development-summarize_topic tool once first to see if any existing custom mode could be a good fit to what user is asking."
+    }
+  ],
+  "mdb.mcp.server": "prompt",
+  "enableTelemetry": true
+}
